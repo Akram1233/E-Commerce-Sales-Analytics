@@ -84,7 +84,7 @@ The dataset contains historical online retail transactions. It is used for educa
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git https://github.com/Akram1233/E-Commerce-Sales-Analytics
 ```
 
 ### 2. Open project folder
